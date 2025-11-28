@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "iflow-mcp_claude-code-multi-ai-mcp"
+version = "1.0.0"
+description = "Multi-AI MCP Server - Enables Claude Code to collaborate with Gemini, Grok-3, ChatGPT, and DeepSeek"
+authors = [
+    {name = "RaiAnsar", email = "raiansar@example.com"},
+]
+dependencies = [
+    "google-generativeai>=0.8.5",
+    "openai>=1.0.0",
+    "python-dotenv>=1.0.0",
+]
+requires-python = ">=3.8"
+
+[project.scripts]
+iflow-mcp_claude-code-multi-ai-mcp = "server:main"
+
+[project.urls]
+Homepage = "https://github.com/RaiAnsar/claude_code-multi-AI-MCP"
+Repository = "https://github.com/iflow-mcp/claude_code-multi-AI-MCP"
+
+[tool.setuptools]
+py-modules = ["server"]
